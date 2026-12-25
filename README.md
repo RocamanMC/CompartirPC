@@ -63,7 +63,7 @@
 2. Guárdalo en una carpeta dedicada (por ejemplo `C:\CompartirPC\compartirpc.exe`) en cada PC.
 3. Ejecútalo en ambos equipos conectados a la misma red local.
 
-> **Nota sobre el repositorio privado:** para usar el enlace de descarga directa debes haber iniciado sesión en GitHub con una cuenta con acceso a este repositorio.
+> **Nota:** `compartirpc.exe` es autónomo e incluye el driver de pantalla virtual `MttVDD` integrado. Para audio virtual (opcional) se descarga VB-Cable oficial en 1 clic desde la propia pestaña *Pantalla*.
 
 ---
 
